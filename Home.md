@@ -1,6 +1,11 @@
 # Bestiary Wiki
 
-This wiki will guide users through how to create their own packages.
+This wiki will guide you through setting up your own custom Bestiary server. There are four main steps:
+
+1. Create a server
+2. Import a game package
+3. Create views
+4. Compile/publish views
 
 ## Creating a Package
 
